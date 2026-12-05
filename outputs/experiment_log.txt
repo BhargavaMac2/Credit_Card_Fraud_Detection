@@ -1,0 +1,111 @@
+
+=================================================================
+CREDIT CARD FRAUD DETECTION USING PYOD
+=================================================================
+
+=================================================================
+STEP 1: DATASET LOADING
+=================================================================
+Dataset shape: (284807, 31)
+Total transactions: 284,807
+Missing values: 0
+Legitimate: 284,315
+Fraudulent: 492
+Fraud percentage: 0.1727%
+
+=================================================================
+STEP 2: DATA PREPROCESSING
+=================================================================
+Training samples: 227,845
+Testing samples: 56,962
+Input features: 30
+Training fraud cases: 394
+Testing fraud cases: 98
+Feature standardization completed.
+Class excluded from model input.
+Preprocessing completed successfully.
+
+=================================================================
+STEP 3: AUTOENCODER MODEL TRAINING
+=================================================================
+Epochs: 20
+Batch size: 256
+Learning rate: 0.001
+Contamination: 0.0020
+Processing device: cpu
+Starting unsupervised training...
+
+Epoch 1/20, loss=0.7523, time=1.46s
+Epoch 2/20, loss=0.6076, time=1.46s
+Epoch 3/20, loss=0.5643, time=1.42s
+Epoch 4/20, loss=0.5406, time=1.41s
+Epoch 5/20, loss=0.5216, time=1.41s
+Epoch 6/20, loss=0.5089, time=1.40s
+Epoch 7/20, loss=0.4962, time=1.40s
+Epoch 8/20, loss=0.4891, time=1.39s
+Epoch 9/20, loss=0.4807, time=1.39s
+Epoch 10/20, loss=0.4739, time=1.40s
+Epoch 11/20, loss=0.4699, time=1.39s
+Epoch 12/20, loss=0.4645, time=1.41s
+Epoch 13/20, loss=0.4640, time=1.52s
+Epoch 14/20, loss=0.4573, time=1.40s
+Epoch 15/20, loss=0.4569, time=1.39s
+Epoch 16/20, loss=0.4540, time=1.39s
+Epoch 17/20, loss=0.4515, time=1.38s
+Epoch 18/20, loss=0.4445, time=1.39s
+Epoch 19/20, loss=0.4457, time=1.37s
+Epoch 20/20, loss=0.4398, time=1.39s
+
+AutoEncoder training completed successfully.
+Training time: 30.42 seconds
+Anomaly threshold: 9.479078
+
+=================================================================
+STEP 4: FRAUD DETECTION AND EVALUATION
+=================================================================
+CREDIT CARD FRAUD DETECTION RESULTS
+=================================================================
+Testing transactions: 56,962
+Actual fraudulent transactions: 98
+Predicted anomalies: 117
+Training time: 30.42 seconds
+Anomaly threshold: 9.479078
+
+PERFORMANCE METRICS
+Accuracy            : 0.997209
+Precision           : 0.239316
+Recall              : 0.285714
+F1-score            : 0.260465
+ROC-AUC             : 0.944045
+Average Precision   : 0.173564
+
+CONFUSION MATRIX
+True Negatives  (TN): 56,775
+False Positives (FP): 89
+False Negatives (FN): 70
+True Positives  (TP): 28
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+  Legitimate     0.9988    0.9984    0.9986     56864
+  Fraudulent     0.2393    0.2857    0.2605        98
+
+    accuracy                         0.9972     56962
+   macro avg     0.6190    0.6421    0.6295     56962
+weighted avg     0.9975    0.9972    0.9973     56962
+
+
+=================================================================
+STEP 5: PERFORMANCE VISUALIZATIONS
+=================================================================
+Saved: confusion_matrix.png
+Saved: reconstruction_errors.png
+Saved: roc_curve.png
+Saved: precision_recall_curve.png
+
+=================================================================
+EXPERIMENT COMPLETED SUCCESSFULLY
+=================================================================
+Results saved in: /Users/bhargavamachineni/Downloads/Credit_Card_Fraud_Detection/outputs
+All performance visualizations generated.

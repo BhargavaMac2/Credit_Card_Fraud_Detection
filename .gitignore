@@ -1,0 +1,24 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large dataset files
+data/*.csv
+data/*.zip
+
+# macOS system files
+.DS_Store
+
+# IDE settings
+.vscode/
+
+# Environment variables and credentials
+.env
+
+# Local screenshots
+screenshots/

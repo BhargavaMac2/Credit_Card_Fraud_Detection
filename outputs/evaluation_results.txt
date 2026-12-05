@@ -1,0 +1,31 @@
+CREDIT CARD FRAUD DETECTION RESULTS
+=================================================================
+Testing transactions: 56,962
+Actual fraudulent transactions: 98
+Predicted anomalies: 117
+Training time: 30.42 seconds
+Anomaly threshold: 9.479078
+
+PERFORMANCE METRICS
+Accuracy            : 0.997209
+Precision           : 0.239316
+Recall              : 0.285714
+F1-score            : 0.260465
+ROC-AUC             : 0.944045
+Average Precision   : 0.173564
+
+CONFUSION MATRIX
+True Negatives  (TN): 56,775
+False Positives (FP): 89
+False Negatives (FN): 70
+True Positives  (TP): 28
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+  Legitimate     0.9988    0.9984    0.9986     56864
+  Fraudulent     0.2393    0.2857    0.2605        98
+
+    accuracy                         0.9972     56962
+   macro avg     0.6190    0.6421    0.6295     56962
+weighted avg     0.9975    0.9972    0.9973     56962
